@@ -1,0 +1,5 @@
+2025-08-29 09:17:59 INFO: Executing Step: Plot the Simulated Path from motion_data_generator
+2025-08-29 09:17:59 ERROR: Execution failed: python /home/test/MSAF/scripts/plot_ref_path.py
+python: can't open file '/home/test/MSAF/scripts/plot_ref_path.py': [Errno 2] No such file or directory
+
+2025-08-29 09:17:59 ERROR: Step 'Plot the Simulated Path from motion_data_generator' failed. Aborting the remaining steps.
